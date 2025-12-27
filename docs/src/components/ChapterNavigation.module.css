@@ -1,0 +1,62 @@
+.chapterNavigation {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  font-family: var(--ifm-font-family-base);
+}
+
+.navigationContainer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.previousLink,
+.nextLink {
+  flex: 1;
+  min-width: 200px;
+}
+
+.previousLink h4,
+.nextLink h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+  color: #6c757d;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.previousLink a,
+.nextLink a {
+  text-decoration: none;
+  color: var(--ifm-color-primary);
+  font-weight: 500;
+  font-size: 1.1rem;
+  display: block;
+  transition: color 0.2s ease;
+}
+
+.previousLink a:hover,
+.nextLink a:hover {
+  color: var(--ifm-color-primary-darker);
+  text-decoration: underline;
+}
+
+.arrow {
+  color: #6c757d;
+}
+
+@media (max-width: 768px) {
+  .navigationContainer {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .previousLink,
+  .nextLink {
+    min-width: unset;
+  }
+}

@@ -1,0 +1,213 @@
+/**
+ * Copyright (c) 2017-present, Facebook, Inc.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+/* Professional Book Styling for AI Robotics Textbook */
+:root {
+  --ifm-color-primary: #1a365d; /* Deep navy blue */
+  --ifm-color-primary-dark: #142a46;
+  --ifm-color-primary-darker: #0f1f35;
+  --ifm-color-primary-darkest: #0a1424;
+  --ifm-color-primary-light: #2a4a70;
+  --ifm-color-primary-lighter: #3a5f85;
+  --ifm-color-primary-lightest: #4a749a;
+  --ifm-code-font-size: 95%;
+  --ifm-font-family-base: 'Georgia, serif'; /* More book-like font */
+  --ifm-heading-font-family: 'Helvetica, Arial, sans-serif';
+  --ifm-h1-font-size: 2.5rem;
+  --ifm-h2-font-size: 1.8rem;
+  --ifm-h3-font-size: 1.5rem;
+  --ifm-h4-font-size: 1.2rem;
+  --ifm-line-height-base: 1.6;
+  --ifm-color-content: #292929;
+  --ifm-color-content-secondary: #595959;
+  --ifm-background-color: #ffffff;
+  --ifm-footer-background-color: #f8f9fa;
+  --ifm-navbar-background-color: #ffffff;
+  --ifm-menu-color: #2c3e50;
+  --ifm-menu-color-active: #1a365d;
+}
+
+/* Apply book-like styling to main content */
+article {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+/* Heading styling for professional book appearance */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: var(--ifm-menu-color);
+}
+
+h1 {
+  border-bottom: 3px solid var(--ifm-color-primary);
+  padding-bottom: 0.5rem;
+  margin-top: 0;
+}
+
+h2 {
+  border-bottom: 2px solid #eaecef;
+  padding-bottom: 0.3rem;
+}
+
+/* Table styling for professional appearance */
+table {
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+table th, table td {
+  padding: 0.75rem;
+  border: 1px solid #eaecef;
+}
+
+table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+/* Blockquote styling for professional appearance */
+blockquote {
+  border-left: 4px solid var(--ifm-color-primary);
+  background-color: #f8fafc;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+  color: var(--ifm-color-content-secondary);
+}
+
+/* Code block styling for professional appearance */
+code {
+  background-color: #f1f3f5;
+  padding: 0.2rem 0.4rem;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+pre {
+  background-color: #f8f9fa !important;
+  border: 1px solid #eaecef;
+  border-radius: 4px;
+  padding: 1rem;
+}
+
+pre code {
+  background: none;
+  padding: 0;
+}
+
+/* Link styling */
+a {
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* List styling */
+ul, ol {
+  padding-left: 1.5rem;
+  margin: 1rem 0;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+/* Better spacing for content */
+p {
+  margin-bottom: 1rem;
+}
+
+/* Chapter navigation styling */
+.chapter-navigation {
+  background-color: #f8f9fa;
+  border: 1px solid #eaecef;
+  border-radius: 4px;
+  padding: 1rem;
+  margin: 2rem 0;
+}
+
+.chapter-navigation a {
+  color: var(--ifm-color-primary);
+  font-weight: 500;
+}
+
+/* Better sidebar styling */
+.menu {
+  font-size: 0.9rem;
+}
+
+.menu__link {
+  color: var(--ifm-menu-color);
+}
+
+.menu__link--active {
+  color: var(--ifm-menu-color-active);
+  font-weight: 600;
+}
+
+/* Better footer styling */
+.footer {
+  background-color: var(--ifm-footer-background-color);
+  color: var(--ifm-color-content-secondary);
+}
+
+/* Responsive design improvements */
+@media (max-width: 996px) {
+  article {
+    padding: 1rem 0.5rem;
+    font-size: 1rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Highlighted text for important concepts */
+.important {
+  background-color: #fff3cd;
+  border-left: 4px solid #ffc107;
+  padding: 1rem;
+  margin: 1.5rem 0;
+  border-radius: 0 4px 4px 0;
+}
+
+/* Definition boxes for key terms */
+.definition {
+  background-color: #e7f3ff;
+  border-left: 4px solid #3498db;
+  padding: 1rem;
+  margin: 1.5rem 0;
+  border-radius: 0 4px 4px 0;
+  font-style: italic;
+}
+
+/* Improved code block highlighting */
+.docusaurus-highlight-code-line {
+  background-color: rgba(0, 0, 0, 0.05);
+  display: block;
+  margin: 0 calc(-1 * var(--ifm-pre-padding));
+  padding: 0 var(--ifm-pre-padding);
+  border-left: 3px solid var(--ifm-color-primary);
+}
+
+html[data-theme='dark'] .docusaurus-highlight-code-line {
+  background-color: rgba(255, 255, 255, 0.1);
+}

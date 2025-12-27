@@ -1,0 +1,137 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backend
+/backend/__pycache__/
+/backend/*.py[cod]
+/backend/*$py.class
+/backend/venv/
+/backend/env/
+/backend/.env
+/backend/.env.local
+/backend/.env.dev
+/backend/.env.prod
+/backend/logs/
+/backend/log/
+
+# Docs
+/docs/node_modules/
+/docs/.docusaurus/
+/docs/build/
+/docs/.env
+/docs/.env.local
+/docs/.env.dev
+/docs/.env.prod
+
+# Web
+/web/node_modules/
+/web/build/
+/web/.env
+/web/.env.local
+/web/.env.dev
+/web/.env.prod
+
+# Unity
+/unity/Assets/
+/unity/ProjectSettings/
+/unity/Packages/
+/unity/Library/
+/unity/Temp/
+/unity/Obj/
+/unity/Logs/
+/unity/UserSettings/
+*.unityproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svr
+
+# ROS 2
+/ros2_packages/build/
+/ros2_packages/install/
+/ros2_packages/log/
+/ros2_packages/src/
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.dev
+.env.prod
+.env.test
+.env*.local
+.env*.dev
+.env*.prod
+.env*.test
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.cov/
+coverage.xml
+*.log
+
+# CI/CD
+.github/
+.gitlab/
+
+# Docker
+.dockerignore
+*.dockerignore
+
+# IDE specific
+.vs/
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

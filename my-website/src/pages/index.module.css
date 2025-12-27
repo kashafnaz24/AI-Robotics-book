@@ -1,0 +1,60 @@
+/**
+ * CSS files with the .module.css suffix will be treated as CSS modules
+ * and scoped locally.
+ */
+
+.heroBanner {
+padding: 6px 14px;
+border-radius: 999px;
+font-size: 0.85rem;
+margin-bottom: 1rem;
+}
+
+
+.heroTitle {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+
+.heroSubtitle {
+max-width: 600px;
+margin: 0 auto 2rem;
+font-size: 1.2rem;
+color: #6d7db3;
+}
+
+
+.buttons {
+display: flex;
+justify-content: center;
+}
+
+
+.primaryButton {
+background: #6366f1;
+color: #ffffff;
+padding: 0.9rem 2rem;
+border-radius: 10px;
+font-size: 1.05rem;
+font-weight: 600;
+text-decoration: none;
+transition: all 0.3s ease;
+}
+
+
+.primaryButton:hover {
+background: #4f46e5;
+color: #ffffff;
+transform: translateY(-2px);
+}
+
+
+@media screen and (max-width: 996px) {
+.heroTitle {
+font-size: 2.2rem;
+}
+}
+

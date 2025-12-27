@@ -1,0 +1,153 @@
+.bookLayout {
+  display: flex;
+  min-height: 100vh;
+  font-family: var(--ifm-font-family-base);
+}
+
+.bookMain {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background-color: #fff;
+}
+
+.bookContent {
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Typography enhancements for book-like appearance */
+.bookContent h1 {
+  font-family: var(--ifm-heading-font-family);
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  color: var(--ifm-menu-color);
+  border-bottom: 3px solid var(--ifm-color-primary);
+  padding-bottom: 0.5rem;
+}
+
+.bookContent h2 {
+  font-family: var(--ifm-heading-font-family);
+  font-weight: 500;
+  line-height: 1.3;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: var(--ifm-menu-color);
+  border-bottom: 2px solid #eaecef;
+  padding-bottom: 0.3rem;
+}
+
+.bookContent h3 {
+  font-family: var(--ifm-heading-font-family);
+  font-weight: 500;
+  line-height: 1.3;
+  margin-top: 1.8rem;
+  margin-bottom: 0.8rem;
+  color: var(--ifm-menu-color);
+}
+
+.bookContent h4 {
+  font-family: var(--ifm-heading-font-family);
+  font-weight: 500;
+  line-height: 1.35;
+  margin-top: 1.5rem;
+  margin-bottom: 0.7rem;
+  color: var(--ifm-menu-color);
+}
+
+.bookContent p {
+  margin-bottom: 1rem;
+  line-height: 1.7;
+  color: var(--ifm-color-content);
+}
+
+.bookContent ul,
+.bookContent ol {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.bookContent li {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.bookContent a {
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+
+.bookContent a:hover {
+  text-decoration: underline;
+}
+
+.bookContent code {
+  font-size: 0.9em;
+  padding: 0.2rem 0.4rem;
+  background-color: #f1f3f5;
+  border-radius: 3px;
+  color: #d6336c;
+}
+
+.bookContent pre {
+  margin: 1.5rem 0;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+
+.bookContent pre code {
+  padding: 1rem;
+  background-color: #f8f9fa !important;
+  border-radius: 6px;
+}
+
+.bookContent blockquote {
+  margin: 1.5rem 0;
+  padding: 1rem 1.5rem;
+  border-left: 4px solid var(--ifm-color-primary);
+  background-color: #f8fafc;
+  font-style: italic;
+  color: var(--ifm-color-content-secondary);
+}
+
+/* Responsive design */
+@media (max-width: 996px) {
+  .bookMain {
+    padding: 1rem 0.5rem;
+  }
+
+  .bookContent {
+    padding: 0 0.75rem;
+    max-width: 100%;
+  }
+
+  .bookContent h1 {
+    font-size: 1.8rem;
+  }
+
+  .bookContent h2 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .bookMain {
+    padding: 0.5rem 0.25rem;
+  }
+
+  .bookContent {
+    padding: 0 0.5rem;
+  }
+
+  .bookContent h1 {
+    font-size: 1.6rem;
+  }
+
+  .bookContent h2 {
+    font-size: 1.3rem;
+  }
+}

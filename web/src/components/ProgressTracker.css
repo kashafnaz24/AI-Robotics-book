@@ -1,0 +1,132 @@
+.progress-tracker {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.progress-tracker h3 {
+  margin-top: 0;
+  color: #333;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.5rem;
+}
+
+.overall-progress {
+  margin-bottom: 1.5rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 20px;
+  background-color: #e9ecef;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progress-bar.small {
+  height: 12px;
+  border-radius: 6px;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #28a745;
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  text-align: center;
+  font-weight: bold;
+  color: #333;
+}
+
+.level-progress {
+  margin-bottom: 1.5rem;
+}
+
+.level-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.level-item:last-child {
+  margin-bottom: 0;
+}
+
+.level-label {
+  width: 100px;
+  font-weight: bold;
+  color: #333;
+}
+
+.level-percent {
+  width: 40px;
+  text-align: right;
+  margin-left: 0.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.completed-items {
+  margin-bottom: 1.5rem;
+}
+
+.completed-items h4 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  color: #333;
+}
+
+.completed-items ul {
+  padding-left: 1.5rem;
+  margin-bottom: 0;
+}
+
+.completed-items li {
+  margin-bottom: 0.25rem;
+  color: #555;
+}
+
+.progress-actions {
+  text-align: center;
+}
+
+.mark-complete-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.mark-complete-btn:hover {
+  background-color: #0056b3;
+}
+
+@media (max-width: 768px) {
+  .level-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .level-label {
+    margin-bottom: 0.5rem;
+  }
+
+  .progress-bar.small {
+    width: 100%;
+    margin: 0.5rem 0;
+  }
+
+  .level-percent {
+    align-self: flex-end;
+    margin: 0;
+  }
+}
