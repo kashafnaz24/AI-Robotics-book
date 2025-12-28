@@ -114,3 +114,4 @@ The system follows a multi-component architecture:
 - **Frontend**: React application for interactive learning experiences
 - **Simulation**: ROS 2 packages and Unity projects for practical exercises
 - **AI Services**: OpenAI integration with RAG capabilities using Qdrant# AI-Robotics-book
+# AI-Robotics-book
